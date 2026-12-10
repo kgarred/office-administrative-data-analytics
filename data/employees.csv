@@ -1,0 +1,31 @@
+Employee_ID,First_Name,Last_Name,Department,Job_Title,Email,Joining_Date,Employment_Status,Salary
+EMP001,Amelia,Carter,Administration,Office Administrator,amelia.carter@example.com,2022-03-14,Active,28500
+EMP002,Noah,Bennett,Finance,Finance Assistant,noah.bennett@example.com,2021-11-08,Active,27000
+EMP003,Olivia,Reed,Operations,Operations Coordinator,olivia.reed@example.com,2023-01-16,Active,29500
+EMP004,George,Patel,HR,HR Assistant,george.patel@example.com,2020-06-22,Active,26500
+EMP005,Isla,Morgan,Sales,Sales Administrator,isla.morgan@example.com,2022-09-05,Active,26000
+EMP006,Arthur,Collins,IT,IT Support Assistant,arthur.collins@example.com,2024-02-12,Active,28000
+EMP007,Ava,Turner,Administration,Receptionist,ava.turner@example.com,2023-07-03,Active,24000
+EMP008,Leo,Hughes,Finance,Accounts Administrator,leo.hughes@example.com,2019-04-29,Active,30000
+EMP009,Freya,Ward,Operations,Operations Assistant,freya.ward@example.com,2024-05-20,Active,25500
+EMP010,Oscar,Brooks,HR,Recruitment Assistant,oscar.brooks@example.com,2021-02-01,Active,27500
+EMP011,Grace,Foster,Sales,Sales Support,grace.foster@example.com,2022-12-12,Active,25000
+EMP012,Harry,Price,IT,Data Support Analyst,harry.price@example.com,2020-10-19,Active,31500
+EMP013,Mia,Bailey,Administration,Team Administrator,mia.bailey@example.com,2023-03-27,Active,25800
+EMP014,Jack,Cooper,Finance,Accounts Assistant,jack.cooper@example.com,2024-01-08,Active,25200
+EMP015,Poppy,Richardson,Operations,Facilities Assistant,poppy.richardson@example.com,2021-08-16,Active,24500
+EMP016,Charlie,Gray,Sales,Customer Support,charlie.gray@example.com,2020-12-07,Active,26200
+EMP017,Ella,James,HR,HR Coordinator,ella.james@example.com,2022-05-09,Active,29000
+EMP018,Thomas,Watson,IT,IT Administrator,thomas.watson@example.com,2023-10-02,Active,30500
+EMP019,Sophie,Wood,Administration,Office Assistant,sophie.wood@example.com,2024-06-17,Active,23500
+EMP020,Jacob,Morris,Finance,Payroll Assistant,jacob.morris@example.com,2019-09-23,Active,28500
+EMP021,Lily,Cook,Operations,Logistics Administrator,lily.cook@example.com,2022-02-14,Active,27500
+EMP022,Ethan,Bell,Sales,Sales Coordinator,ethan.bell@example.com,2021-07-26,Active,29200
+EMP023,Evie,Murphy,HR,People Administrator,evie.murphy@example.com,2024-03-04,Active,25500
+EMP024,Lucas,Bailey,IT,Junior Systems Analyst,lucas.bailey@example.com,2023-05-15,Active,32000
+EMP025,Ruby,Kelly,Administration,Facilities Coordinator,ruby.kelly@example.com,2020-01-13,Active,28000
+EMP026,Finley,Sanders,Finance,Credit Control Assistant,finley.sanders@example.com,2022-10-31,Active,26800
+EMP027,Daisy,Barker,Operations,Office Services Assistant,daisy.barker@example.com,2021-03-22,Active,24800
+EMP028,Theo,Fisher,Sales,Customer Service Administrator,theo.fisher@example.com,2023-08-07,Active,25700
+EMP029,Esme,Russell,HR,Training Administrator,esme.russell@example.com,2022-06-06,Active,27200
+EMP030,Alfie,Ellis,IT,IT Support Technician,alfie.ellis@example.com,2024-04-15,Active,29000
